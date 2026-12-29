@@ -301,3 +301,46 @@
 
 
 
+.box16{
+    display: flex;
+    gap: 60px;
+    background-color: #F4FBF8;
+    border-radius: 16px;
+    margin-top: 80px;
+    height: 460px;
+}
+.box17{
+    width: 560px;
+    height: 460px;
+    padding-left: 50px;
+    display: block;
+}
+.box18{
+    padding: 55px 50px 50px 10px;
+    width: 520px;
+}
+.box19{
+    margin: 0 0 20px 0;
+    font-size: 36px;
+    color: black;
+}
+.box20{
+    margin: 0 0 20px 0;
+    font-size: 16px;
+    line-height: 1.6;
+    color: gray;
+}
+.box21{
+    margin: 0 0 32px 0;
+    font-size: 16px;
+    line-height: 1.6;
+    color: gray;
+}
+.box22{
+    background-color: #24AB70;
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    font-size: 16px;
+    border-radius: 35px;
+}
